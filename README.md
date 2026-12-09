@@ -1,7 +1,12 @@
+<p align="center">
+  <img src="assets/screen.jpg" alt="Header" width="100%%" />
+</p>
+
 # Hi, I'm Cat 🐱  
+
 Technical Lead / Software Developer focused on backend systems, full-stack development, and software architecture.
 
-I specialize in designing and building reliable, maintainable software systems across backend services, cloud platforms, data tooling, agentic AI, and game development.
+I specialize in designing and building reliable, maintainable software systems across backend services, cloud platforms, data tooling and agentic AI. In my free time, I focus on developing a 2D game engine and game project for fun.
 
 ---
 
@@ -47,9 +52,13 @@ and [SqlServer.ScriptClassifier](https://github.com/CatFortman/SqlServer.ScriptC
 ### [MonoGameFramework.Net8](https://github.com/CatFortman/MonoGameFramework.Net8)  
 ![.NET](https://img.shields.io/badge/.NET-8.0-blue) ![GitHub stars](https://img.shields.io/github/stars/CatFortman/MonoGameFramework.Net8?style=flat)
 
-Modular MonoGame 3.8 framework for .NET 8, with ECS and OOP templates over a shared engine library for 2D game development.
+Reusable MonoGame 3.8 (DesktopGL) framework built on .NET 8, designed as a lightweight foundation for 2D game development.
 
-**Features**: ECS and scene-based OOP templates • Input, sprite, animation and tilemap systems • Content pipeline setup
+Provides a modular engine-style architecture supporting both Object-Oriented (scene-based) gameplay and Entity Component System (ECS) simulation models, with shared engine infrastructure.
+
+Focused on clean separation between engine systems, gameplay composition, and content pipeline management, enabling flexible game architecture experimentation and rapid prototyping.
+
+**Features**: ECS + OOP pipelines • Scene composition framework • Input buffering • Collision system • Sprite/animation system • Tilemap rendering • Shared engine library
 
 ---
 
@@ -77,7 +86,7 @@ graph TB
 
 subgraph A[Applications]
 MC[MatchConnect]
-MG[MonoGameFramework]
+MG[MonoGame Framework]
 end
 
 subgraph B[Platform & Security]
@@ -108,9 +117,9 @@ MIG --> MCP
 
 ## 💯 GitHub Stats
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=CatFortman&show_icons=true&theme=gruvbox)](https://github.com/CatFortman)
+![Cat's GitHub stats](./profile/stats.svg)
 
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CatFortman&layout=compact&langs_count=6&theme=gruvbox)](https://github.com/CatFortman)
+![Top languages](./profile/top-langs.svg)
 
 ---
 
