@@ -1,43 +1,33 @@
 <p align="center">
-  <img src="assets/screen.jpg" alt="Header" width="100%%" />
+  <img src="assets/screen.jpg" alt="Header" width="100%" />
 </p>
 
-# Hi, I'm Cat 🐱  
+# Hi, I'm Cat 🐱
 
-Technical Lead / Software Developer focused on backend systems, full-stack development, and software architecture.
+Senior Consultant, Engineering, at an IT consulting firm. I help clients design and deliver enterprise platforms on .NET, Azure and SQL Server: software architecture, system integration and hands-on delivery, and increasingly agentic AI built on top of the systems they already run.
 
-I specialize in designing and building reliable, maintainable software systems across backend services, cloud platforms, data tooling and agentic AI. In my free time, I focus on developing a 2D game engine and game project for fun.
+Outside client work I build open-source SQL Server tooling (database change management, diagnostics, agentic incident triage), and a 2D game engine for fun.
 
 ---
 
 ## Technologies
 
-| Skills | Applied Work |
-|--------|-------------|
-| ⚙️ .NET / ASP.NET Core | Full-stack web applications (MatchConnect, auth systems), MigrationOps |
-| ☁️ Azure Cloud Services | Event-driven architecture exploration (in progress) |
-| 🔐 Authentication / OAuth2 / JWT | OpenIddict.AuthorizationServer |
-| 🗄️ SQL Server / Data Design | MigrationOps, SqlServer.EngineeringToolkit |
-| 🤖 Agentic AI / MCP | SqlServer.Mcp, SqlServer.OpsAgent (Claude Agent SDK) |
-| 🌐 SPA Development (TypeScript) | Angular-based client architecture |
-| 🎮 Game Development (MonoGame) | MonoGameFramework.Net8 |
-| 🧱 System Design | MigrationOps, SqlServer agent stack, Auth Server |
-| 🔄 Data Pipelines | Transaction analysis + logging concepts (planned) |
+| Area | Public work |
+|------|-------------|
+| .NET / ASP.NET Core | MigrationOps, SqlServer.Mcp, OpenIddict.AuthorizationServer |
+| SQL Server / data design | MigrationOps, SqlServer.EngineeringToolkit |
+| Agentic AI / MCP | SqlServer.Mcp, SqlServer.OpsAgent (Claude Agent SDK) |
+| Authentication / OAuth2 / OpenID Connect | OpenIddict.AuthorizationServer |
+| System design | SqlServer agent stack, MigrationOps |
+| Game development (MonoGame) | MonoGameFramework.Net8 |
+
+Azure work is mostly client delivery and isn't public.
 
 ---
 
-## ⭐ Highlighted Projects
+## Highlighted projects
 
-### [MigrationOps](https://github.com/CatFortman/MigrationOps)  
-![.NET](https://img.shields.io/badge/.NET-8.0-blue) ![GitHub stars](https://img.shields.io/github/stars/CatFortman/MigrationOps?style=flat)
-
-Database schema versioning and source control for SQL Server. Inspired by SQL source control and Entity Framework migrations.
-
-**Features**: Ordered, folder-per-database migrations • Checksum drift detection • Validate and rolled-back dry-run as CI gates • Web dashboard
-
----
-
-### [SqlServer agent stack](https://github.com/CatFortman/SqlServer.OpsAgent)  
+### [SqlServer agent stack](https://github.com/CatFortman/SqlServer.OpsAgent)
 ![.NET](https://img.shields.io/badge/.NET-8.0-blue) ![Python](https://img.shields.io/badge/Python-3.13-blue) ![Claude Agent SDK](https://img.shields.io/badge/Claude_Agent_SDK-orange)
 
 AI-assisted SQL Server incident triage, built in three parts:
@@ -49,7 +39,34 @@ and [SqlServer.ScriptClassifier](https://github.com/CatFortman/SqlServer.ScriptC
 
 ---
 
-### [MonoGameFramework.Net8](https://github.com/CatFortman/MonoGameFramework.Net8)  
+### [MigrationOps](https://github.com/CatFortman/MigrationOps)
+![.NET](https://img.shields.io/badge/.NET-8.0-blue) ![GitHub stars](https://img.shields.io/github/stars/CatFortman/MigrationOps?style=flat)
+
+Database schema versioning and source control for SQL Server. Inspired by SQL source control and Entity Framework migrations.
+
+**Features**: Ordered, folder-per-database migrations • Checksum drift detection • Validate and rolled-back dry-run as CI gates • Web dashboard
+
+---
+
+### [SqlServer.EngineeringToolkit](https://github.com/CatFortman/SqlServer.EngineeringToolkit)
+![SQL Server](https://img.shields.io/badge/SQL_Server-2019-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white) ![GitHub stars](https://img.shields.io/github/stars/CatFortman/SqlServer.EngineeringToolkit?style=flat)
+
+Collection of SQL Server scripts covering database operations, debugging, schema analysis, and maintenance patterns. The source material for the agent stack above.
+
+**Features**: Performance debugging • Schema analysis • Maintenance utilities
+
+---
+
+### [OpenIddict.AuthorizationServer](https://github.com/CatFortman/OpenIddict.AuthorizationServer)
+![.NET](https://img.shields.io/badge/.NET-9.0-blue) ![GitHub stars](https://img.shields.io/github/stars/CatFortman/OpenIddict.AuthorizationServer?style=flat)
+
+OAuth2 / OpenID Connect authorization server implementing authentication flows using OpenIddict.
+
+**Features**: OAuth2 flows • OpenID Connect • Token management
+
+---
+
+### [MonoGameFramework.Net8](https://github.com/CatFortman/MonoGameFramework.Net8)
 ![.NET](https://img.shields.io/badge/.NET-8.0-blue) ![GitHub stars](https://img.shields.io/github/stars/CatFortman/MonoGameFramework.Net8?style=flat)
 
 Reusable MonoGame 3.8 (DesktopGL) framework built on .NET 8, designed as a lightweight foundation for 2D game development.
@@ -62,65 +79,39 @@ Focused on clean separation between engine systems, gameplay composition, and co
 
 ---
 
-### [SqlServer.EngineeringToolkit](https://github.com/CatFortman/SqlServer.EngineeringToolkit)  
-![SQL Server](https://img.shields.io/badge/SQL_Server-2019-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white) ![GitHub stars](https://img.shields.io/github/stars/CatFortman/SqlServer.EngineeringToolkit?style=flat)
-
-Collection of SQL Server scripts covering database operations, debugging, schema analysis, and maintenance patterns.
-
-**Features**: Performance debugging • Schema analysis • Maintenance utilities
-
----
-
-### [OpenIddict.AuthorizationServer](https://github.com/CatFortman/OpenIddict.AuthorizationServer)  
-![.NET](https://img.shields.io/badge/.NET-9.0-blue) ![GitHub stars](https://img.shields.io/github/stars/CatFortman/OpenIddict.AuthorizationServer?style=flat)
-
-OAuth2 / OpenID Connect authorization server implementing authentication flows using OpenIddict.
-
-**Features**: OAuth2 flows • OpenID Connect • Token management
-
----
-## 🗺️ Domain Map
+## How the projects fit together
 
 ```mermaid
-graph TB
+graph LR
 
-subgraph A[Applications]
-MC[MatchConnect]
-MG[MonoGame Framework]
-end
-
-subgraph B[Platform & Security]
-AUTH[Auth Server - OpenIddict]
+subgraph Data[Data & tooling]
+SQL[SqlServer.EngineeringToolkit]
 MIG[MigrationOps]
 end
 
-subgraph C[Data & Tooling]
-SQL[SqlServer Toolkit]
-end
-
-subgraph D[Agentic AI]
+subgraph AI[Agentic AI]
 MCP[SqlServer.Mcp]
 OPS[SqlServer.OpsAgent]
 CLS[SqlServer.ScriptClassifier]
 end
 
-subgraph E[Future Architecture Work]
-AZ[Event-Driven Pipeline]
+subgraph Platform[Platform & security]
+AUTH[OpenIddict.AuthorizationServer]
+end
+
+subgraph Games[Games]
+MG[MonoGameFramework.Net8]
 end
 
 SQL --> MCP
 SQL --> CLS
+MIG --> MCP
 MCP --> OPS
 CLS --> OPS
-MIG --> MCP
 ```
 
-## 💯 GitHub Stats
+## GitHub stats
 
 ![Cat's GitHub stats](./profile/stats.svg)
 
 ![Top languages](./profile/top-langs.svg)
-
----
-
-![](https://komarev.com/ghpvc/?username=CatFortman&color=orange)
