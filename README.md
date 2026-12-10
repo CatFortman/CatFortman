@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/screen.jpg" alt="Header" width="100%" />
+  <img src="assets/code-twist.png" alt="Header" width="100%" />
 </p>
 
 # Hi, I'm Cat 🐱
