@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">cat fortman&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 142, Total Commits  (last year) : 239, Total PRs: 59, Total Issues: 92, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 152, Total Commits  (last year) : 239, Total PRs: 59, Total Issues: 92, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 94.03544259304758;
+        stroke-dashoffset: 92.95589365188566;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >142</text>
+      >152</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
